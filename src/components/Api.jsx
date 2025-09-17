@@ -32,10 +32,11 @@ const Api = () => {
             </div> : (
                 <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '20px', marginTop: '100px' }}>
                     {musics.map((music, index) => (
-                        <div key={index} style={{ backgroundColor: 'teal', color: 'white', padding: '20px', borderRadius: '20px' }}>
-                            {/* <img src={product.image} width={200} height={200} style={{ marin: '0px auto', borderRadius: '20px' }} /> */}
+                        <div key={index} style={{ backgroundColor: 'pink', color: 'white', padding: '20px', borderRadius: '20px', width:"300px" }}>
+                            <img src={music.SongImage} width={200} height={200} style={{ marin: '0px auto', borderRadius: '20px' }} /> 
                             <p>{music.title}</p>
-                            <p>{music.songUrl}</p>
+                            < p className='border border-2 border-secondary bg-secondary rounded-5'>Song URL: {music.songUrl}</p>
+                            {/* <button >PLAY SONG {music.songUrl}</button> */}
                             <p>{music.artist}</p>
                             <p>{music.genre}</p>
                             {/* <button style={{ border: 'none', padding: '15px 30px', borderRadius: '30px' }}>Add to Cart</button> */}
